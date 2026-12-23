@@ -33,6 +33,8 @@
 │           ├── SKILL.md
 │           └── references/
 │               └── odds-market-playbook.md
+├── assets/
+│   └── wechat-sponsor.jpg            # 微信赞赏码（开源维护自愿支持）
 ├── docs/
 │   └── renxuan9-rules.md             # 胜负任选九场官方玩法规则要点
 ├── scripts/
@@ -103,6 +105,18 @@ cp templates/daily-log-template.md logs/2026-01-01.md
 | **`nutmeg`**（+ `football-docs`） | https://github.com/withqwerty/nutmeg | 请以原仓库 LICENSE 为准 | 参见原仓库安装指引 | 足球事件流、xG/PPDA 指标定义与数据源文档核验 |
 
 > 版权声明：上述第三方工具与技能的知识产权均归原作者及对应开源项目所有，使用前请查阅并遵守各自仓库的开源协议。
+
+---
+
+## 支持与赞赏
+
+如果这套开源分析框架与脚本对你的足球数据研究有所帮助，欢迎顺手点一个 **Star ⭐** 支持；如果愿意请作者喝瓶矿泉水，也可以扫描下方微信赞赏码：
+
+<p align="center">
+  <img src="./assets/wechat-sponsor.jpg" alt="微信赞赏码" width="240" />
+</p>
+
+> **说明**：赞赏纯属对开源代码、规则模板与文档维护的自愿支持，**不附带任何赛事预测、推荐服务或付费答疑**；赞赏留言请勿包含敏感或违规词汇。
 
 ---
 

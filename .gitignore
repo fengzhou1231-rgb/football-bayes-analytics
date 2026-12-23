@@ -1,0 +1,28 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Temporary Data / Downloads / Secrets / Local Personal Records
+*.xls
+*.xlsx
+*.tmp
+*.log
+tmp/
+.env
+.env.local
+predictions/
+reports/
+logs/
+ledger.md
